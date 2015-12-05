@@ -1,5 +1,4 @@
 
 # Jibreel
 
-## Jibreel is a framework built for capturing an IoT System with a graph 
-
+## Jibreel is an Open Source graph based programming framework built from the ground up  for IoT and Robotics applications
