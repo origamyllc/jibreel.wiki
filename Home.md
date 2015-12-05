@@ -1,8 +1,7 @@
-Welcome to the jibreel wiki!
 
-**# Jibreel**
+# Jibreel
 
-Jibreel is a framework built for capturing an IoT System with a graph 
+## Jibreel is a framework built for capturing an IoT System with a graph 
 
 In IoT Relationships graph are the key!
 
