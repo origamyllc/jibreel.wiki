@@ -15,7 +15,8 @@
 * Jibreel devides the physical graph into 6 types on nodes
   * **Device Node** : is used to save the basic device information like Brand,Model,IP address,Mac address etc
   * **Configuration Node** : is used to save default readings and other metadata for sensors on that device
-  * **Collector Node**
-  * ** Controller Node**
-  * ** Compute Node**
-  * ** Commute Node **
+  * **Collector Node** : is used to collect and transmit readings from the sensor it can be turned on or off 
+  * **Controller Node** : gets data from the collector node and compares against the configuration node it 
+then triggers some computation or transformation 
+  * **Compute Node** : is used to process data , generate events if required
+  * **Commute Node ** : used to take action based on generated event 
