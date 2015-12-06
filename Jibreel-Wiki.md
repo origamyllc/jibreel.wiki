@@ -19,4 +19,4 @@
   * **Controller Node** : gets data from the collector node and compares against the configuration node it 
 then triggers some computation or transformation 
   * **Compute Node** : is used to process data , generate events if required
-  * **Commute Node ** : used to take action based on generated event 
+  * **Commute Node** : executes actions based on occured event
