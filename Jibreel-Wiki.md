@@ -14,8 +14,8 @@
 * it also provides authentication and end-to-end encryption throughout all points of connection, so that data is never exchanged between devices and  without proven identity.
 * Jibreel devides the physical graph into 6 types on nodes
   * **Device Node** : is used to save the basic device information like Brand,Model,IP address,Mac address etc
-  * Configuration Node
-  * Collector Node
-  * Controller Node
-  * Compute Node
-  * Commute Node 
+  * **Configuration Node** : is used to save default readings and other metadata for sensors on that device
+  * **Collector Node**
+  * ** Controller Node**
+  * ** Compute Node**
+  * ** Commute Node **
