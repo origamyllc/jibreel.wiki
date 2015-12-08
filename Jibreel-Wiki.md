@@ -20,3 +20,4 @@
 then triggers some computation or transformation 
   * **Compute Node** : is used to process data , generate events if required
   * **Commute Node** : executes actions based on occured event
+  * **Coordinator Nodes ** : executes device to device interactions
